@@ -1,0 +1,11 @@
+user_id,session_id,login_time,feature_used,conversion,experiment_group
+1,101,2025-08-01 09:00:00,search,1,A
+2,102,2025-08-01 09:05:00,profile,0,B
+3,103,2025-08-01 09:10:00,search,1,A
+4,104,2025-08-01 09:15:00,settings,0,B
+5,105,2025-08-01 09:20:00,search,1,A
+6,106,2025-08-01 09:25:00,profile,0,B
+7,107,2025-08-01 09:30:00,search,1,A
+8,108,2025-08-01 09:35:00,settings,0,B
+9,109,2025-08-01 09:40:00,search,1,A
+10,110,2025-08-01 09:45:00,profile,0,B
